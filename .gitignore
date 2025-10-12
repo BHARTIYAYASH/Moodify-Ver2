@@ -201,3 +201,8 @@ temp_face.jpg
 # System files
 desktop.ini
 Thumbs.db
+
+# Additional large files that should not be committed
+*.dll
+*.so
+*.dylib
