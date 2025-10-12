@@ -1,0 +1,1 @@
+# Training package for Moodify application
