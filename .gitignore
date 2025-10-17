@@ -206,3 +206,9 @@ Thumbs.db
 *.dll
 *.so
 *.dylib
+
+# Explicit virtual environment exclusion
+venv/
+env/
+.venv/
+virtualenv/
