@@ -89,7 +89,7 @@ def detect_emotion(frame):
 
 
 def get_weather(city_name):
-    api_key = '0e4b84ad3970947c687b626d4b323f42'  # Replace with your API key
+    api_key = ''  # Replace with your API key
     base_url = "http://api.openweathermap.org/data/2.5/weather?"
     complete_url = base_url + "appid=" + api_key + "&q=" + city_name
     response = requests.get(complete_url)
